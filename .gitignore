@@ -1,0 +1,17 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Datasets
+data/
+*.csv
+
+# Additional PDFs
+*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights
+*.pth
+*.pt
